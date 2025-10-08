@@ -1,19 +1,15 @@
 #ifndef NODE_HPP
 #define NODE_HPP
 
+template <typename T>
 class Node {
-    private:
-        int data;
-        Node* next;
     public:
-        Node();
-        ~Node();
-
-        int get_data();
-        int set_data(int);
-
-        Node*()
-
+        T data;
+        Node* next;
+        Node(T data) {
+            this->data = data;
+            next = nullptr;
+        }
 };
 
 #endif
