@@ -1,3 +1,16 @@
+/*
+* /name 
+* 	-> SLL.hpp
+* /summary
+*	-> Class declarations + definitions for a Single Linked List data structure include push,pop,peek, and print/log using template types.
+*
+* /requirements
+	-> A SLL requires a Node class to hold data and a pointer to the next Node for linking.
+	
+ /description
+	-> A Single Linked List (SLL) is a dynamic datastructure for a list of elements. Unlike an array, a SLL's memory lives on the heap, and is thus dynamic and very expandable.
+*/
+
 #ifndef SLL_HPP
 #define SLL_HPP
 
